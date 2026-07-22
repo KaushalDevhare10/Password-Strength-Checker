@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Checker</title>
+</head>
+<body>
+
+    <h1>Password Strength Checker</h1>
+
+    <form method="POST">
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Enter Password"
+            required>
+
+        <button type="submit">
+            Check Password
+        </button>
+
+    </form>
+
+    {% if score is not none %}
+
+        <h2>Score : {{ score }}/100</h2>
+
+        <h2>Strength : {{ strength }}</h2>
+
+        <h3>Suggestions</h3>
+
+        <ul>
+
+        {% for suggestion in suggestions %}
+
+            <li>{{ suggestion }}</li>
+
+        {% endfor %}
+
+        </ul>
+
+    {% endif %}
+
+</body>
+</html>
