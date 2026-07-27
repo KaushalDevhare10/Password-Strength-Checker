@@ -5,30 +5,30 @@
 </head>
 <body>
 
-    <h1>Password Strength Checker</h1>
+    <h1>🔒 Password Strength Checker</h1>
+    <h3>Please Enter Your Password</h3>
 
-    <form method="POST">
+  <form method="POST">
 
-        <input
-            type="password"
-            name="password"
-            placeholder="Enter Password"
-            required>
+    <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter Your Password"
+        required>
+             <button type="submit">
+        Check
+    </button>
 
-        <button type="submit" class="btn btn-primary w-100">
-    Check Strength
-</button>
-        
-
-    </form>
+</form>
 
     {% if score is not none %}
 
-        <h2>Score : {{ score }}/100</h2>
+        <h3>Your Score : {{ score }}/100</h3>
 
-        <h2>Strength : {{ strength }}</h2>
+        <h3>Your Password Strength : {{ strength }}</h3>
 
-        <h3>Suggestions</h3>
+        <h3>Suggestions for Your password</h3>
 
         <ul>
 
