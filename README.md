@@ -38,4 +38,3 @@ A modern web-based Password Strength Checker built using **Python** and **Flask*
 
 ---
 
-## 📂 Project Structure
