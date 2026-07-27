@@ -9,7 +9,8 @@ A modern web-based Password Strength Checker built using **Python** and **Flask*
 <img width="700" height="562" alt="image" src="https://github.com/user-attachments/assets/2a97e1fc-243b-4649-a981-464376704b0a" />
 
 
-![Home Page](images/home.png)
+<img width="612" height="521" alt="image" src="https://github.com/user-attachments/assets/c721734f-7ae6-4e9f-a197-d122f7f71096" />
+
 
 ---
 
